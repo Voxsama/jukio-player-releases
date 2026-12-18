@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.21 — 2026-12-18
+
+### Changes
+- clean-ui: rewrite 6 broken screens with standard Compose
+
 ## 1.6.20 — 2026-12-18
 
 ### Changes
