@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.19 — 2026-12-18
+
+### Changes
+- Remove all Pirate Radio themed visuals; PIRATE direction falls through to clean Modern styling
+
 ## 1.6.18 — 2026-11-18
 
 ### Better
