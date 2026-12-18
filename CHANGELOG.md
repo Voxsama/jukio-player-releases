@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.20 — 2026-12-18
+
+### Changes
+- Rebuild Now Playing screen from scratch — clean white-first design
+
 ## 1.6.19 — 2026-12-18
 
 ### Changes
